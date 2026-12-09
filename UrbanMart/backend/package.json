@@ -1,0 +1,12 @@
+{
+  "name": "urbanmart-backend",
+  "version": "1.0.0",
+  "description": "UrbanMart e-commerce demo (Express, in-memory data)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

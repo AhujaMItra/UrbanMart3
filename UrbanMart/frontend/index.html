@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UrbanMart – Clothes, Shoes & Electronics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <h1>Everyday style and tech, up to 40% off</h1>
+          <p>Jackets, sneakers, headphones and more. Free delivery on orders of ₹499 and above.</p>
+          <a class="cta" href="#products">Shop now</a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><span>👕</span><span>👟</span><span>🎧</span></div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filter by category">
+          <button class="chip active" data-cat="All">All</button>
+          <button class="chip" data-cat="Clothes">Clothes</button>
+          <button class="chip" data-cat="Shoes">Shoes</button>
+          <button class="chip" data-cat="Electronics">Electronics</button>
+        </div>
+        <label class="sort">Sort by
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="rating">Top rated</option>
+          </select>
+        </label>
+      </div>
+      <p class="result-info" id="resultInfo"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
